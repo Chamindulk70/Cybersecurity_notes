@@ -1,4 +1,6 @@
 #!/usr/bin/python
+import utils.transport
+import utils.session
 import requests, sys, json, copy, fileinput
 
 TR_SESSION = requests.session()
